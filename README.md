@@ -108,11 +108,22 @@ All notebooks were executed end to end with **Python 3.13.5**, **scikit-learn 1.
 
 `Python` · `pandas` · `NumPy` · `scikit-learn` · `NLTK` · `matplotlib` · `seaborn` · `wordcloud` · `Jupyter Notebook`
 
+## Author
+
+| | |
+|---|---|
+| **Name** | Goudi Bernard Gnazou |
+| **Role** | Data Science Intern, Oasis Infobyte |
+| **Program** | Oasis Infobyte Skill Internship Program (OIBSIP), Data Science track |
+| **Project** | Data Science track: Tasks 1, 4 and 5 |
+| **Email** | [bernard.gnazou01@gmail.com](mailto:bernard.gnazou01@gmail.com) |
+| **GitHub** | [github.com/MrArtemix](https://github.com/MrArtemix) |
+
+Feedback and suggestions are welcome: open an issue on this repository.
+
 ---
 
 <div align="center">
-
-**Author:** Artemix · [GitHub @MrArtemix](https://github.com/MrArtemix)
 
 Completed as part of the **[Oasis Infobyte](https://www.oasisinfobyte.com)** Skill Internship Program
 

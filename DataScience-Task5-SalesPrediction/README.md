@@ -28,6 +28,7 @@
 8. [Repository structure](#8-repository-structure)
 9. [Task requirements coverage](#9-task-requirements-coverage)
 10. [References](#10-references)
+11. [Author](#11-author)
 
 ---
 
@@ -238,9 +239,23 @@ DataScience-Task5-SalesPrediction/
 
 ---
 
+## 11. Author
+
+| | |
+|---|---|
+| **Name** | Goudi Bernard Gnazou |
+| **Role** | Data Science Intern, Oasis Infobyte |
+| **Program** | Oasis Infobyte Skill Internship Program (OIBSIP), Data Science track |
+| **Project** | Task 5: Sales Prediction |
+| **Email** | [bernard.gnazou01@gmail.com](mailto:bernard.gnazou01@gmail.com) |
+| **GitHub** | [github.com/MrArtemix](https://github.com/MrArtemix) |
+
+Feedback and suggestions are welcome: open an issue on this repository.
+
+---
+
 <div align="center">
 
-**Author:** Artemix · [GitHub @MrArtemix](https://github.com/MrArtemix)<br/>
 Completed as part of the **Oasis Infobyte** Data Science Internship · `#oasisinfobyte`
 
 </div>
